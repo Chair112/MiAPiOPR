@@ -1,0 +1,191 @@
+{
+  "inertia": [
+    495.76,
+    156.82,
+    36.06,
+    27.78,
+    19.72,
+    16.65,
+    13.81
+  ],
+  "silhouette_k": {
+    "2": 0.6167,
+    "3": 0.721,
+    "4": 0.6373,
+    "5": 0.5563,
+    "6": 0.4324,
+    "7": 0.4357
+  },
+  "best_k": 3,
+  "digits": [
+    {
+      "init": "k-means++",
+      "time": 0.21,
+      "inertia": 70270.2,
+      "homo": 0.603,
+      "compl": 0.683,
+      "v-meas": 0.64,
+      "ARI": 0.478,
+      "AMI": 0.636,
+      "silhouette": 0.138
+    },
+    {
+      "init": "random",
+      "time": 0.1,
+      "inertia": 69485.2,
+      "homo": 0.612,
+      "compl": 0.658,
+      "v-meas": 0.634,
+      "ARI": 0.481,
+      "AMI": 0.63,
+      "silhouette": 0.134
+    },
+    {
+      "init": "PCA-based",
+      "time": 0.02,
+      "inertia": 71018.5,
+      "homo": 0.675,
+      "compl": 0.725,
+      "v-meas": 0.699,
+      "ARI": 0.548,
+      "AMI": 0.696,
+      "silhouette": 0.142
+    }
+  ],
+  "digits_pca2_silhouette": 0.3769,
+  "algorithms": [
+    {
+      "algorithm": "K-means",
+      "time": 0.27,
+      "ARI": 0.667,
+      "AMI": 0.737,
+      "Homogeneity": 0.736,
+      "Completeness": 0.743,
+      "V-measure": 0.739,
+      "Silhouette": 0.183
+    },
+    {
+      "algorithm": "Affinity",
+      "time": 3.11,
+      "ARI": 0.175,
+      "AMI": 0.612,
+      "Homogeneity": 0.959,
+      "Completeness": 0.487,
+      "V-measure": 0.646,
+      "Silhouette": 0.102
+    },
+    {
+      "algorithm": "Spectral",
+      "time": 0.33,
+      "ARI": 0.756,
+      "AMI": 0.852,
+      "Homogeneity": 0.832,
+      "Completeness": 0.877,
+      "V-measure": 0.854,
+      "Silhouette": 0.173
+    },
+    {
+      "algorithm": "Agglomerative",
+      "time": 0.14,
+      "ARI": 0.794,
+      "AMI": 0.867,
+      "Homogeneity": 0.858,
+      "Completeness": 0.879,
+      "V-measure": 0.868,
+      "Silhouette": 0.184
+    }
+  ],
+  "dbscan_grid": [
+    {
+      "eps": 0.4,
+      "min_samples": 3,
+      "clusters": 4,
+      "noise": 22
+    },
+    {
+      "eps": 0.4,
+      "min_samples": 5,
+      "clusters": 4,
+      "noise": 32
+    },
+    {
+      "eps": 0.5,
+      "min_samples": 3,
+      "clusters": 4,
+      "noise": 10
+    },
+    {
+      "eps": 0.5,
+      "min_samples": 5,
+      "clusters": 2,
+      "noise": 17
+    },
+    {
+      "eps": 0.6,
+      "min_samples": 3,
+      "clusters": 3,
+      "noise": 5
+    },
+    {
+      "eps": 0.6,
+      "min_samples": 5,
+      "clusters": 2,
+      "noise": 9
+    },
+    {
+      "eps": 0.7,
+      "min_samples": 3,
+      "clusters": 2,
+      "noise": 3
+    },
+    {
+      "eps": 0.7,
+      "min_samples": 5,
+      "clusters": 2,
+      "noise": 3
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 3,
+      "clusters": 2,
+      "noise": 2
+    },
+    {
+      "eps": 0.8,
+      "min_samples": 5,
+      "clusters": 2,
+      "noise": 2
+    },
+    {
+      "eps": 0.9,
+      "min_samples": 3,
+      "clusters": 2,
+      "noise": 0
+    },
+    {
+      "eps": 0.9,
+      "min_samples": 5,
+      "clusters": 2,
+      "noise": 0
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 3,
+      "clusters": 2,
+      "noise": 0
+    },
+    {
+      "eps": 1.0,
+      "min_samples": 5,
+      "clusters": 2,
+      "noise": 0
+    }
+  ],
+  "dbscan": {
+    "eps": 0.7,
+    "min_samples": 3,
+    "clusters": 2,
+    "noise": 3,
+    "ari": 0.5621
+  }
+}

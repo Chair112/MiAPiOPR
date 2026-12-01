@@ -1,0 +1,516 @@
+{
+ "corpus": {
+  "name": "text8",
+  "path": "D:\\ml_practices_env\\data\\gensim\\text8\\text8.gz",
+  "size_mb": 33.2,
+  "words_approx": 17000000
+ },
+ "onehot": {
+  "vocab": [
+   "cat",
+   "mat",
+   "on",
+   "sat",
+   "the"
+  ],
+  "cosine_cat_mat": 0.0
+ },
+ "cbow": {
+  "vocab": 71290,
+  "dim": 100,
+  "train_min": 0.8409234801928203,
+  "neighbors": {
+   "king": [
+    [
+     "prince",
+     0.747
+    ],
+    [
+     "kings",
+     0.709
+    ],
+    [
+     "queen",
+     0.709
+    ],
+    [
+     "emperor",
+     0.684
+    ],
+    [
+     "throne",
+     0.678
+    ],
+    [
+     "vii",
+     0.661
+    ],
+    [
+     "aragon",
+     0.658
+    ],
+    [
+     "pharaoh",
+     0.654
+    ]
+   ],
+   "cat": [
+    [
+     "dog",
+     0.851
+    ],
+    [
+     "pig",
+     0.795
+    ],
+    [
+     "bird",
+     0.786
+    ],
+    [
+     "panda",
+     0.779
+    ],
+    [
+     "goat",
+     0.778
+    ],
+    [
+     "hamster",
+     0.761
+    ],
+    [
+     "pet",
+     0.756
+    ],
+    [
+     "blonde",
+     0.75
+    ]
+   ],
+   "paris": [
+    [
+     "munich",
+     0.744
+    ],
+    [
+     "vienna",
+     0.733
+    ],
+    [
+     "venice",
+     0.717
+    ],
+    [
+     "louvre",
+     0.697
+    ],
+    [
+     "florence",
+     0.696
+    ],
+    [
+     "bologna",
+     0.688
+    ],
+    [
+     "milan",
+     0.688
+    ],
+    [
+     "villa",
+     0.686
+    ]
+   ],
+   "computer": [
+    [
+     "computers",
+     0.728
+    ],
+    [
+     "computing",
+     0.701
+    ],
+    [
+     "console",
+     0.669
+    ],
+    [
+     "programmer",
+     0.665
+    ],
+    [
+     "mainframe",
+     0.648
+    ],
+    [
+     "hardware",
+     0.641
+    ],
+    [
+     "handheld",
+     0.637
+    ],
+    [
+     "bios",
+     0.636
+    ]
+   ]
+  },
+  "similarity": [
+   {
+    "пара": "car — minivan",
+    "вручную": 0.287,
+    "gensim": 0.287
+   },
+   {
+    "пара": "car — bicycle",
+    "вручную": 0.604,
+    "gensim": 0.604
+   },
+   {
+    "пара": "car — airplane",
+    "вручную": 0.536,
+    "gensim": 0.536
+   },
+   {
+    "пара": "car — cereal",
+    "вручную": 0.213,
+    "gensim": 0.213
+   },
+   {
+    "пара": "car — communism",
+    "вручную": -0.245,
+    "gensim": -0.245
+   },
+   {
+    "пара": "king — queen",
+    "вручную": 0.709,
+    "gensim": 0.709
+   },
+   {
+    "пара": "cat — dog",
+    "вручную": 0.851,
+    "gensim": 0.851
+   },
+   {
+    "пара": "paris — france",
+    "вручную": 0.61,
+    "gensim": 0.61
+   },
+   {
+    "пара": "good — bad",
+    "вручную": 0.749,
+    "gensim": 0.749
+   }
+  ],
+  "doesnt_match": [
+   {
+    "set": "fire, water, land, sea, air, car",
+    "odd": "car"
+   },
+   {
+    "set": "cat, dog, horse, cow, table",
+    "odd": "table"
+   },
+   {
+    "set": "red, green, blue, yellow, seven",
+    "odd": "seven"
+   },
+   {
+    "set": "paris, london, berlin, moscow, banana",
+    "odd": "banana"
+   }
+  ],
+  "semantic_top1": 0.3333333333333333,
+  "semantic_top5": 0.5833333333333334,
+  "syntactic_top1": 0.0,
+  "syntactic_top5": 0.0
+ },
+ "skipgram": {
+  "vocab": 71290,
+  "dim": 100,
+  "train_min": 1.138119916121165,
+  "semantic_top1": 0.16666666666666666,
+  "semantic_top5": 0.4166666666666667,
+  "syntactic_top1": 0.0,
+  "syntactic_top5": 0.0,
+  "neighbors_king": [
+   [
+    "prince",
+    0.774
+   ],
+   [
+    "aragon",
+    0.76
+   ],
+   [
+    "haakon",
+    0.751
+   ],
+   [
+    "viii",
+    0.745
+   ],
+   [
+    "canute",
+    0.74
+   ],
+   [
+    "kings",
+    0.739
+   ],
+   [
+    "vii",
+    0.738
+   ],
+   [
+    "pretender",
+    0.737
+   ]
+  ]
+ },
+ "analogies": {
+  "france_paris_moscow": [
+   [
+    "finland",
+    0.758
+   ],
+   [
+    "lithuania",
+    0.755
+   ],
+   [
+    "russia",
+    0.749
+   ],
+   [
+    "libya",
+    0.719
+   ],
+   [
+    "ussr",
+    0.718
+   ],
+   [
+    "afghanistan",
+    0.708
+   ],
+   [
+    "moldova",
+    0.697
+   ],
+   [
+    "chechnya",
+    0.694
+   ]
+  ],
+  "cases": [
+   {
+    "операция": "france − paris + moscow",
+    "ожидание": "russia",
+    "топ-1": "finland",
+    "верно": false,
+    "что получилось": "finland, lithuania, russia",
+    "смысл": "страна по столице"
+   },
+   {
+    "операция": "king − man + woman",
+    "ожидание": "queen",
+    "топ-1": "queen",
+    "верно": true,
+    "что получилось": "queen, empress, prince",
+    "смысл": "род"
+   },
+   {
+    "операция": "japan − tokyo + russia",
+    "ожидание": "moscow",
+    "топ-1": "ussr",
+    "верно": false,
+    "что получилось": "ussr, europe, turkey",
+    "смысл": "столица"
+   },
+   {
+    "операция": "drunk − was + is",
+    "ожидание": "sober",
+    "топ-1": "cooked",
+    "верно": false,
+    "что получилось": "cooked, eaten, smoked",
+    "смысл": "время и состояние"
+   },
+   {
+    "операция": "car − minivan + bicycle",
+    "ожидание": "motorcycle",
+    "топ-1": "racing",
+    "верно": false,
+    "что получилось": "racing, vehicle, driver",
+    "смысл": "транспорт"
+   },
+   {
+    "операция": "pizza − italy + sushi",
+    "ожидание": "japan",
+    "топ-1": "lemon",
+    "верно": false,
+    "что получилось": "lemon, flavored, chili",
+    "смысл": "кухня и страна"
+   },
+   {
+    "операция": "einstein − physics + shakespeare",
+    "ожидание": "literature",
+    "топ-1": "marlowe",
+    "верно": false,
+    "что получилось": "marlowe, stoker, hemingway",
+    "смысл": "учёный и наука"
+   }
+  ],
+  "semantic_rows": [
+   {
+    "запрос": "moscow − france + paris",
+    "ответ": "munich",
+    "ожидалось": "russia",
+    "топ-1": false
+   },
+   {
+    "запрос": "paris − germany + berlin",
+    "ответ": "louvre",
+    "ожидалось": "france",
+    "топ-1": false
+   },
+   {
+    "запрос": "paris − england + london",
+    "ответ": "berlin",
+    "ожидалось": "france",
+    "топ-1": false
+   },
+   {
+    "запрос": "madrid − italy + rome",
+    "ответ": "fort",
+    "ожидалось": "spain",
+    "топ-1": false
+   },
+   {
+    "запрос": "beijing − japan + tokyo",
+    "ответ": "helsinki",
+    "ожидалось": "china",
+    "топ-1": false
+   },
+   {
+    "запрос": "woman − man + king",
+    "ответ": "queen",
+    "ожидалось": "queen",
+    "топ-1": true
+   },
+   {
+    "запрос": "girl − boy + prince",
+    "ответ": "princess",
+    "ожидалось": "princess",
+    "топ-1": true
+   },
+   {
+    "запрос": "woman − man + father",
+    "ответ": "mother",
+    "ожидалось": "mother",
+    "топ-1": true
+   },
+   {
+    "запрос": "three − two + one",
+    "ответ": "seven",
+    "ожидалось": "four",
+    "топ-1": false
+   },
+   {
+    "запрос": "three − four + two",
+    "ответ": "five",
+    "ожидалось": "six",
+    "топ-1": false
+   },
+   {
+    "запрос": "friday − tuesday + monday",
+    "ответ": "thursday",
+    "ожидалось": "saturday",
+    "топ-1": false
+   },
+   {
+    "запрос": "spring − winter + summer",
+    "ответ": "autumn",
+    "ожидалось": "autumn",
+    "топ-1": true
+   }
+  ],
+  "syntactic_rows": [
+   {
+    "запрос": "dogs − cat + cats",
+    "ответ": "predators",
+    "ожидалось": "dog",
+    "топ-1": false
+   },
+   {
+    "запрос": "books − car + cars",
+    "ответ": "collections",
+    "ожидалось": "book",
+    "топ-1": false
+   },
+   {
+    "запрос": "ran − walk + walked",
+    "ответ": "broke",
+    "ожидалось": "run",
+    "топ-1": false
+   },
+   {
+    "запрос": "smaller − big + bigger",
+    "ответ": "larger",
+    "ожидалось": "small",
+    "топ-1": false
+   },
+   {
+    "запрос": "slower − fast + faster",
+    "ответ": "quicker",
+    "ожидалось": "slow",
+    "топ-1": false
+   },
+   {
+    "запрос": "sadder − happy + happier",
+    "ответ": "—",
+    "ожидалось": "sad",
+    "топ-1": false
+   },
+   {
+    "запрос": "spoken − write + written",
+    "ответ": "attested",
+    "ожидалось": "speak",
+    "топ-1": false
+   },
+   {
+    "запрос": "came − go + went",
+    "ответ": "began",
+    "ожидалось": "come",
+    "топ-1": false
+   },
+   {
+    "запрос": "children − mouse + mice",
+    "ответ": "adults",
+    "ожидалось": "child",
+    "топ-1": false
+   },
+   {
+    "запрос": "its − they + their",
+    "ответ": "his",
+    "ожидалось": "it",
+    "топ-1": false
+   },
+   {
+    "запрос": "worse − good + better",
+    "ответ": "sooner",
+    "ожидалось": "bad",
+    "топ-1": false
+   },
+   {
+    "запрос": "lowest − high + highest",
+    "ответ": "largest",
+    "ожидалось": "low",
+    "топ-1": false
+   }
+  ]
+ },
+ "tsne_words": 54
+}

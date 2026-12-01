@@ -1,0 +1,309 @@
+{
+  "dataset": {
+    "name": "Let's Dance (ирландские народные мелодии, ABC)",
+    "source": "https://raw.githubusercontent.com/MITDeepLearning/introtodeeplearning/master/mitdeeplearning/data/irish.abc",
+    "songs": 806,
+    "chars": 197605,
+    "vocab_size": 83,
+    "body_alphabet_size": 52,
+    "song_len_min": 56,
+    "song_len_median": 231,
+    "song_len_max": 603,
+    "vocab": "\n !\"#'(),-./0123456789:<=>ABCDEFGHIJKLMNOPQRSTUVWXYZ[]^_abcdefghijklmnopqrstuvwxyz|"
+  },
+  "model": {
+    "layers": [
+      "Embedding(83, 256)",
+      "LSTM(1024, return_sequences=True)",
+      "Dense(83)"
+    ],
+    "params_embedding": 21248,
+    "params_lstm": 5246976,
+    "params_dense": 85075,
+    "params_total": 5353299
+  },
+  "training": {
+    "iterations": 300,
+    "planned": 600,
+    "methodichka_planned": 20000,
+    "batch": 64,
+    "seq_len": 150,
+    "lr": 0.01,
+    "optimizer": "Adam",
+    "time_s": 722.7,
+    "s_per_iter": 2.41,
+    "stopped_early": true,
+    "ckpt": "D:\\ml_practices_env\\data\\abc\\abc_lstm.weights.h5",
+    "history": {
+      "iter": [
+        1,
+        25,
+        50,
+        75,
+        100,
+        125,
+        150,
+        175,
+        200,
+        225,
+        250,
+        275,
+        300
+      ],
+      "train": [
+        4.419371604919434,
+        3.520913924413692,
+        2.4038712173748484,
+        1.8485281145102581,
+        1.551710157601193,
+        1.3851245503346803,
+        1.2937167874172244,
+        1.229803584764901,
+        1.181397532449453,
+        1.1435418614168034,
+        1.1068683780044497,
+        1.0643188277255813,
+        1.0280351060790645
+      ],
+      "val": [
+        4.223614692687988,
+        2.4380459785461426,
+        1.8882282972335815,
+        1.7146120071411133,
+        1.6514452695846558,
+        1.6218438148498535,
+        1.588666558265686,
+        1.5858166217803955,
+        1.523583173751831,
+        1.5235021114349365,
+        1.519340991973877,
+        1.480850338935852,
+        1.488884687423706
+      ],
+      "val_acc": [
+        0.1497916728258133,
+        0.2693749964237213,
+        0.38739582896232605,
+        0.4611458480358124,
+        0.47437500953674316,
+        0.49541667103767395,
+        0.5091666579246521,
+        0.5121874809265137,
+        0.5252083539962769,
+        0.5309374928474426,
+        0.5386458039283752,
+        0.5467708110809326,
+        0.5482291579246521
+      ],
+      "val_top5": [
+        0.4633333384990692,
+        0.6405208110809326,
+        0.7983333468437195,
+        0.8414583206176758,
+        0.8485416769981384,
+        0.8504166603088379,
+        0.8543750047683716,
+        0.8556249737739563,
+        0.8723958134651184,
+        0.8736458420753479,
+        0.8704166412353516,
+        0.8807291388511658,
+        0.8805208206176758
+      ]
+    },
+    "final_train_loss": 1.0280351060790645,
+    "final_val_loss": 1.488884687423706,
+    "val_acc": 0.5482291579246521,
+    "val_top5": 0.8805208206176758,
+    "perplexity": 4.432149529244095
+  },
+  "generation": {
+    "sampling": {
+      "snippets": 5,
+      "struct_valid": 5,
+      "struct_frac": 1.0,
+      "parsed": 5,
+      "parsed_checked": 5,
+      "parsed_frac": 1.0,
+      "notes": 2366,
+      "body_clean": 0.999725802029065,
+      "unique_chars": 59,
+      "entropy": 4.472120036038595,
+      "trigram_rep": 0.6533466533466534
+    },
+    "argmax": {
+      "snippets": 4,
+      "struct_valid": 4,
+      "struct_frac": 1.0,
+      "parsed": 4,
+      "parsed_checked": 4,
+      "parsed_frac": 1.0,
+      "notes": 2315,
+      "body_clean": 1.0,
+      "unique_chars": 43,
+      "entropy": 3.8952407268091442,
+      "trigram_rep": 0.9465534465534465
+    },
+    "sample_text_head": "X:1\nT:As in Gree\nZ: id:dc-reel-314\nM:C\nL:1/8\nK:D Major\nA|dff2 B2AF|DFAF BFAd|B2dB B2AB|ABAF EFGA|Bdef geae|cAFE DB,A,2|FDFD EDFG|!\nAGF2 DEFA|BFEF GABc|(3BAB A2FG|BdFA GEE2|!\nAdd2 DGBd|g2dG cAGF|EAA^c dAGF|GEDC E2:|!\nFG|Add^c dcGA|BAdB GEEF|DGF2 CFG|!\nd3f gbag|fdfd Adgd|eddc dcdf|edd^c d3:|!\nd|dcAA B3c|ddBA GAF|G3G CB,G,C|!\nC2ED GEEE|FAd2 A2dc|AGFD DB,A,C|EDC2 A,FGA|Bdgd ecAF|!\nB2d fdGc|defd edgd|edef gfdf|ecdB c2Ad|!\ncAAG FDAF|GAcA BcdA|F2FE DGBG|dgg2 fddf|!\nd2AB cBdc|d2g g2fg|!\nfddc d^cAF|GABG DGG2|gfgb abgf|edcB A2:|!\nGA|GEEC B3d|gedg bgag|egdc dGGF|DGGF DFFG|!\nAFDF ADFA|dfdf edgd|cAA2 A2FA|d^cde d2:|!\nBd|g2fg fgaf|gabg bgaf|dfga bgaf|e2cA Bdef|!\ngfga bgdg|gfed BcdB|d2ed Bdgf|dBGG BAG:|!\nA|FADA B2GA|eAcA dcdc|deg^f d2ef|!\nd2G^F EGDG|DFAF DFAF|G2d^c dFFG|!\nAGAF GAFA|BEE2 EFGE|DEFG ADFA|B^Bce defd|cAGF|!\ndedf edBA|G2BG dGBd|cABG AcBA|!\nGFEF eAcA|BdBA FAAc|BGGF DFGA|BGAF G2:|!\n(3ABc|afgf ecAd|ABAF EGFD|DEFG ADDG|!\nDGGE DEFA|dgg2 (3DEF GFEA|defd Add^c|!\nAcAG FDDE|FGAB GECE|DFAA BcdB|cAFA BdA^F|!\nGDDE FDBd|Adfd e2d^c|dBcA G2:|!\n[2 A2GE FGAD|G2cG dged|cAGc AFF2|ABAF Add^c|dedc d3:|!\nf|gedB AGED|GFcA DA,FD|EDEF G2GG|FDD2 D2:|!\ncA|d^cde fdef|gfge fde^c|BdGE DEFE:|!\n[2 agbg fddg|fdad Reaf",
+    "argmax_text_head": "X:1\nT:Anner Spinting No. 2\nZ: id:dc-reel-230\nM:C\nL:1/8\nK:D Major\nA|d2fd Add2|fdd2 fdd2|fdd2 fdd2|!\nf2df edBd|edcA BGG2|Bdef gfed|Bded Bded|cAGE D2:|!\nAB|cAGE DEGA|Bdef gedB|AGAB G2:|!\nBd|g2dg edBd|g2a^f gfde|fdd2 edd2|!\nagfa gfed|cAAG AGEG|Add^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|fdd^c d2:|!\neg|aged edBd|g2a^f gfde|",
+    "gen_time_s": 12.5,
+    "chars_per_s": 319.5,
+    "memorization": {
+      "window": 60,
+      "sampling": 0.0,
+      "argmax": 0.0
+    },
+    "snippets": [
+      "X:1\nT:As in Gree\nZ: id:dc-reel-314\nM:C\nL:1/8\nK:D Major\nA|dff2 B2AF|DFAF BFAd|B2dB B2AB|ABAF EFGA|Bdef geae|cAFE DB,A,2|FDFD EDFG|!\nAGF2 DEFA|BFEF GABc|(3BAB A2FG|BdFA GEE2|!\nAdd2 DGBd|g2dG cAGF|EAA^c dAGF|GEDC E2:|!\nFG|Add^c dcGA|BAdB GEEF|DGF2 CFG|!\nd3f gbag|fdfd Adgd|eddc dcdf|edd^c d3:|!\nd|dcAA B3c|ddBA GAF|G3G CB,G,C|!\nC2ED GEEE|FAd2 A2dc|AGFD DB,A,C|EDC2 A,FGA|Bdgd ecAF|!\nB2d fdGc|defd edgd|edef gfdf|ecdB c2Ad|!\ncAAG FDAF|GAcA BcdA|F2FE DGBG|dgg2 fddf|!\nd2AB cBdc|d2g g2fg|!\nfddc d^cAF|GABG DGG2|gfgb abgf|edcB A2:|!\nGA|GEEC B3d|gedg bgag|egdc dGGF|DGGF DFFG|!\nAFDF ADFA|dfdf edgd|cAA2 A2FA|d^cde d2:|!\nBd|g2fg fgaf|gabg bgaf|dfga bgaf|e2cA Bdef|!\ngfga bgdg|gfed BcdB|d2ed Bdgf|dBGG BAG:|!\nA|FADA B2GA|eAcA dcdc|deg^f d2ef|!\nd2G^F EGDG|DFAF DFAF|G2d^c dFFG|!\nAGAF GAFA|BEE2 EFGE|DEFG ADFA|B^Bce defd|cAGF|!\ndedf edBA|G2BG dGBd|cABG AcBA|!\nGFEF eAcA|BdBA FAAc|BGGF DFGA|BGAF G2:|!\n(3ABc|afgf ecAd|ABAF EGFD|DEFG ADDG|!\nDGGE DEFA|dgg2 (3DEF GFEA|defd Add^c|!\nAcAG FDDE|FGAB GECE|DFAA BcdB|cAFA BdA^F|!\nGDDE FDBd|Adfd e2d^c|dBcA G2:|!\n[2 A2GE FGAD|G2cG dged|cAGc AFF2|ABAF Add^c|dedc d3:|!\nf|gedB AGED|GFcA DA,FD|EDEF G2GG|FDD2 D2:|!\ncA|d^cde fdef|gfge fde^c|BdGE DEFE:|!\n[2 agbg fddg|fdad Reafa|gfga a2fa|gedg eaag|!\nfaga gedB|fafb afdf|g3f gfgd|(3efg (3fdf ecdB|!\nBGG2 deaf|fgaf gfaf|cAA2 Acef|!\ngfag fded|cddf gdcB|A2FA Bged|cAGE egfd|!\n[1 dged gAgc|dcdf edec|dedc BAd:|!\nf|gbb2 gbb2|agec dAFG|Acd^c dcBd|c_BAF GFAD|]!",
+      "X:9\nT:Derry\nZ: id:dc-reel-345\nM:C\nL:1/8\nK:A Dorian\nB|cBc d2c:|EDEF GABF|EDEF GAAF|DFAF GFG2|!\nd2fd B3c|dBGB d^cdB|c3A BAF|GFG EGEF|!\nG2FG AGEG|E3F G3E|D2:|!\nAd|dgbg agfg|afed BdcA|G2FA DAFA|!\nGcBG E3F|AcAG FDDF|G3A efge|d3c dcd:|!\nA|B3G AFGB|d3f gddf|g^cde fged|cdef gedB|!\nAeeg fdd2|^cde^c dgag|fdcA G2:|!\nAd|eAfA bBgc|(3dBA BGB2|gfgb afec|!\ndcac efge|fdcB dBGB|cAAG FDD2:|!",
+      "X:243\nT:Marve Cravera\nZ: id:dc-reel-129\nM:C\nL:1/8\nK:G Major\nGE|DGG2 AGG2|cBcd eddd|e2c'2 g2df edcA|G2 (3GAc B2EG|!\nGBde f2ed|Bdef gedB|cAGE D2DE|!\nEAA2 GBgf|edd2 fddc|BAA2 BEEG|Add2 d3:|!\n[2 Bdd2 g2ag|egdB GEDE|Ad^cd e2dg|f2d2 g2ed|!\ncAA2 AddB|dGAG ABcA|d^cde aege|dAFA GABd|eBBd A2:|!\n(3deg|agbg ageg|agfd gbga|bgbg a2ga|gbge deed|(3efd (3fed (3cde^c d^cde|!\nfdde gece|d2Bd gbbf|e3 dce|dded cAAF|GABd f3e|!\ndggf gfef|g2fg a2fa|bee2 fedg|!\nf2dg e2ed|Bdef gdBG|FAd^c defg|afgf edcA|!\nB2G^F DFAD|=3FA GFGA|^FAFA GFEF|!\nEAAc dAGc|(3ABA G2AF|DFF2 DGFE|D2FD GECF|!\nA,DFD ADDB|cBEG Bcde|fedc BGGF|!\nDGFA cBGA|Bded fdd:|!\ng|a2fa gedg|fded fdfd|cAAF GFED|!\nD2cE FAFA|Gffe d=cAG|EGGF G2FA|!\nd2df gfdd|fddc dgfg|agdB AGG2|Bdeg fddc|!\nd3A Agfg|=fedB cAGc|AGAF D3:|!\ng|f3d e2cA|B3d cdef|gfga aged|cAGE FED:|!\nA|BdBd (3ABc d2EG|ADDE GFGF|_!\nG3B A2dc|dgg2 fdBG|EDEF G2FG|EAFA DAFA|GEEF G2FG|!\nA2c dAA2|aAA2 GcAG|FDD^C EFGA|BddG (3DGF GFGA|!\nB3G A3d|egdg ecAF|GBAG FDD:|!\nf|aeAc Bded|cABc d3:|!"
+    ]
+  },
+  "temperature": [
+    {
+      "snippets": 5,
+      "struct_valid": 5,
+      "struct_frac": 1.0,
+      "parsed": 5,
+      "parsed_checked": 5,
+      "parsed_frac": 1.0,
+      "notes": 1662,
+      "body_clean": 1.0,
+      "unique_chars": 56,
+      "entropy": 4.373618080922935,
+      "trigram_rep": 0.7440079893475366,
+      "temperature": 0.5
+    },
+    {
+      "snippets": 6,
+      "struct_valid": 6,
+      "struct_frac": 1.0,
+      "parsed": 6,
+      "parsed_checked": 6,
+      "parsed_frac": 1.0,
+      "notes": 1721,
+      "body_clean": 1.0,
+      "unique_chars": 59,
+      "entropy": 4.509629564001195,
+      "trigram_rep": 0.6471371504660453,
+      "temperature": 0.8
+    },
+    {
+      "snippets": 5,
+      "struct_valid": 4,
+      "struct_frac": 0.8,
+      "parsed": 4,
+      "parsed_checked": 4,
+      "parsed_frac": 1.0,
+      "notes": 1629,
+      "body_clean": 0.9992581602373887,
+      "unique_chars": 55,
+      "entropy": 4.535033011451887,
+      "trigram_rep": 0.5838881491344874,
+      "temperature": 1.0
+    },
+    {
+      "snippets": 3,
+      "struct_valid": 3,
+      "struct_frac": 1.0,
+      "parsed": 1,
+      "parsed_checked": 3,
+      "parsed_frac": 0.3333333333333333,
+      "notes": 99,
+      "body_clean": 0.997093023255814,
+      "unique_chars": 69,
+      "entropy": 4.629158830984051,
+      "trigram_rep": 0.5033288948069241,
+      "temperature": 1.3
+    }
+  ],
+  "starts": [
+    {
+      "snippets": 4,
+      "struct_valid": 4,
+      "struct_frac": 1.0,
+      "parsed": 4,
+      "parsed_checked": 4,
+      "parsed_frac": 1.0,
+      "notes": 1011,
+      "body_clean": 1.0,
+      "unique_chars": 61,
+      "entropy": 4.574488790531689,
+      "trigram_rep": 0.534,
+      "start": "X:"
+    },
+    {
+      "snippets": 3,
+      "struct_valid": 3,
+      "struct_frac": 1.0,
+      "parsed": 3,
+      "parsed_checked": 3,
+      "parsed_frac": 1.0,
+      "notes": 1144,
+      "body_clean": 1.0,
+      "unique_chars": 58,
+      "entropy": 4.527665512588243,
+      "trigram_rep": 0.5169660678642715,
+      "start": "X:1\nT:"
+    },
+    {
+      "snippets": 3,
+      "struct_valid": 2,
+      "struct_frac": 0.6666666666666666,
+      "parsed": 2,
+      "parsed_checked": 2,
+      "parsed_frac": 1.0,
+      "notes": 1146,
+      "body_clean": 1.0,
+      "unique_chars": 55,
+      "entropy": 4.51645538961407,
+      "trigram_rep": 0.5007451564828613,
+      "start": "M:6/8\nL:1/8\nK:G"
+    },
+    {
+      "snippets": 4,
+      "struct_valid": 3,
+      "struct_frac": 0.75,
+      "parsed": 2,
+      "parsed_checked": 3,
+      "parsed_frac": 0.6666666666666666,
+      "notes": 1050,
+      "body_clean": 1.0,
+      "unique_chars": 57,
+      "entropy": 4.38558923832735,
+      "trigram_rep": 0.5843703334992534,
+      "start": "d2d cBA G2G"
+    }
+  ],
+  "music": {
+    "structural_snippets": 5,
+    "midi_files": [
+      "generated_1.mid",
+      "generated_3.mid",
+      "generated_4.mid"
+    ],
+    "notes_real": 131,
+    "notes_generated": 929
+  },
+  "figures": [
+    "01_dataset.png",
+    "02_batches.png",
+    "03_learning.png",
+    "04_char_distribution.png",
+    "05_temperature.png",
+    "06_start_strings.png",
+    "07_notemap.png"
+  ],
+  "fixes": [
+    "mitdeeplearning несовместим с TF 2.21 / Keras 3: загрузка и генерация написаны заново",
+    "regex с overlapped=True заменён разбиением по пустой строке",
+    "stateful LSTM с фиксированным пакетом заменён явной передачей состояния",
+    "20 000 итераций сокращены до 600 из-за времени обучения на CPU",
+    "abc2wav недоступен: фрагменты сохранены в MIDI через music21"
+  ],
+  "notes": [
+    "Обучение ограничено 600 итерациями (методичка: 20000); на CPU это около 25 минут.",
+    "Архитектура и число параметров совпадают с методичкой: 5 353 299.",
+    "Сэмплирование сравнивается с argmax; argmax вырождается в повтор."
+  ]
+}

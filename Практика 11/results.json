@@ -1,0 +1,187 @@
+{
+  "model": {
+    "name": "VGG11",
+    "params": 132863336,
+    "classes": 1000,
+    "goal": 434,
+    "goal_name": "bath towel"
+  },
+  "demo": {
+    "clean_class": "Samoyed",
+    "clean_prob": 0.6673731207847595,
+    "strong": {
+      "eps": 0.05,
+      "steps": 10,
+      "adv_class": "bath towel",
+      "adv_prob": 0.9999855756759644,
+      "pixel_shift": 0.011450052261352539
+    }
+  },
+  "batch": {
+    "n": 20,
+    "mean_clean_confidence": 0.8518888354301453,
+    "clean_classes": [
+      "daisy",
+      "daisy",
+      "daisy",
+      "daisy",
+      "daisy",
+      "daisy",
+      "cardoon",
+      "daisy",
+      "daisy",
+      "artichoke",
+      "daisy",
+      "daisy",
+      "strawberry",
+      "daisy",
+      "cardoon",
+      "daisy",
+      "daisy",
+      "sulphur butterfly",
+      "sulphur butterfly",
+      "sulphur butterfly"
+    ]
+  },
+  "eps_sweep": [
+    {
+      "eps": 0.002,
+      "targeted": 0.0,
+      "untargeted": 0.0,
+      "target_prob": 0.00034582422813400626,
+      "time": 40.311336517333984
+    },
+    {
+      "eps": 0.005,
+      "targeted": 0.0,
+      "untargeted": 0.5,
+      "target_prob": 0.005630958825349808,
+      "time": 41.02631211280823
+    },
+    {
+      "eps": 0.01,
+      "targeted": 0.20000000298023224,
+      "untargeted": 0.699999988079071,
+      "target_prob": 0.08887629956007004,
+      "time": 41.41276502609253
+    },
+    {
+      "eps": 0.02,
+      "targeted": 0.5,
+      "untargeted": 0.75,
+      "target_prob": 0.36557823419570923,
+      "time": 42.714507818222046
+    },
+    {
+      "eps": 0.05,
+      "targeted": 0.949999988079071,
+      "untargeted": 0.8500000238418579,
+      "target_prob": 0.9272522926330566,
+      "time": 41.97424387931824
+    },
+    {
+      "eps": 0.1,
+      "targeted": 1.0,
+      "untargeted": 0.949999988079071,
+      "target_prob": 0.9999294281005859,
+      "time": 42.796642780303955
+    }
+  ],
+  "steps_sweep": {
+    "0.01": [
+      {
+        "steps": 1,
+        "success": 0.0,
+        "target_prob": 0.005916443653404713
+      },
+      {
+        "steps": 3,
+        "success": 0.10000000149011612,
+        "target_prob": 0.056836314499378204
+      },
+      {
+        "steps": 5,
+        "success": 0.15000000596046448,
+        "target_prob": 0.0751148909330368
+      },
+      {
+        "steps": 10,
+        "success": 0.20000000298023224,
+        "target_prob": 0.08887629956007004
+      }
+    ],
+    "0.02": [
+      {
+        "steps": 1,
+        "success": 0.10000000149011612,
+        "target_prob": 0.01869889907538891
+      },
+      {
+        "steps": 3,
+        "success": 0.4000000059604645,
+        "target_prob": 0.21871943771839142
+      },
+      {
+        "steps": 5,
+        "success": 0.4000000059604645,
+        "target_prob": 0.3006896376609802
+      },
+      {
+        "steps": 10,
+        "success": 0.5,
+        "target_prob": 0.36557823419570923
+      }
+    ]
+  },
+  "examples": {
+    "success": [
+      {
+        "clean": "daisy",
+        "adv": "bath towel",
+        "target_prob": 0.0440392792224884
+      },
+      {
+        "clean": "daisy",
+        "adv": "bath towel",
+        "target_prob": 0.6544197797775269
+      },
+      {
+        "clean": "artichoke",
+        "adv": "bath towel",
+        "target_prob": 0.9543880224227905
+      }
+    ],
+    "failure": [
+      {
+        "clean": "daisy",
+        "adv": "daisy",
+        "target_prob": 0.0031668145675212145
+      },
+      {
+        "clean": "daisy",
+        "adv": "daisy",
+        "target_prob": 0.18351279199123383
+      },
+      {
+        "clean": "daisy",
+        "adv": "daisy",
+        "target_prob": 0.0005311567219905555
+      }
+    ],
+    "attack_eps": 0.02
+  },
+  "figures": [
+    "01_clean_prediction.png",
+    "02_attack_demo.png",
+    "03_epsilon_sweep.png",
+    "04_steps.png",
+    "05_success.png",
+    "06_failure.png"
+  ],
+  "notes": [
+    "CleverHans не используется: FGSM реализован напрямую в PyTorch.",
+    "torch.hub.load('pytorch/vision:v0.10.0') заменён на torchvision.models.vgg11(weights=...).",
+    "Названия классов берутся из weights.meta['categories'].",
+    "Для массового эксперимента взяты 20 локальных изображений Oxford Flowers 102."
+  ]
+}

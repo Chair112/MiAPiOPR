@@ -1,0 +1,242 @@
+{
+  "derivative_check": [
+    {
+      "function": "Тождественная",
+      "max_abs_error": 0.0
+    },
+    {
+      "function": "Единичная ступенька",
+      "max_abs_error": NaN
+    },
+    {
+      "function": "Логистическая",
+      "max_abs_error": 0.0
+    },
+    {
+      "function": "tanh",
+      "max_abs_error": 0.0
+    },
+    {
+      "function": "arctg",
+      "max_abs_error": 0.0
+    },
+    {
+      "function": "Softsign",
+      "max_abs_error": 1e-06
+    },
+    {
+      "function": "ISRU (alpha=1)",
+      "max_abs_error": 0.0
+    },
+    {
+      "function": "ReLU",
+      "max_abs_error": 0.0
+    }
+  ],
+  "single_neuron_accuracy": {
+    "linear": 0.98,
+    "circles": 0.7167
+  },
+  "parameters": {
+    "weights": 51,
+    "biases": 12,
+    "total": 63,
+    "sklearn_shapes": [
+      [
+        [
+          4,
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      [
+        [
+          4,
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      [
+        [
+          5,
+          3
+        ],
+        [
+          3
+        ]
+      ]
+    ]
+  },
+  "regression": {
+    "r2_train": 0.99996,
+    "r2_test": 0.99346
+  },
+  "regression_grid": [
+    {
+      "architecture": "1 слой, 5 нейронов",
+      "max_iter": 100,
+      "r2_test": 0.1211,
+      "loss": 12535.22
+    },
+    {
+      "architecture": "1 слой, 5 нейронов",
+      "max_iter": 500,
+      "r2_test": 0.9192,
+      "loss": 827.4
+    },
+    {
+      "architecture": "1 слой, 50 нейронов",
+      "max_iter": 100,
+      "r2_test": 0.6912,
+      "loss": 3508.99
+    },
+    {
+      "architecture": "1 слой, 50 нейронов",
+      "max_iter": 500,
+      "r2_test": 0.9925,
+      "loss": 24.23
+    },
+    {
+      "architecture": "2 слоя по 15",
+      "max_iter": 100,
+      "r2_test": 0.9561,
+      "loss": 367.39
+    },
+    {
+      "architecture": "2 слоя по 15",
+      "max_iter": 500,
+      "r2_test": 0.9899,
+      "loss": 14.71
+    },
+    {
+      "architecture": "3 слоя по 50",
+      "max_iter": 100,
+      "r2_test": 0.9726,
+      "loss": 5.54
+    },
+    {
+      "architecture": "3 слоя по 50",
+      "max_iter": 500,
+      "r2_test": 0.9741,
+      "loss": 0.0
+    }
+  ],
+  "playground": [
+    {
+      "dataset": "круг",
+      "model": "без скрытых слоёв (лог. регрессия)",
+      "accuracy": 0.933
+    },
+    {
+      "dataset": "круг",
+      "model": "2 нейрона, tanh",
+      "accuracy": 0.933
+    },
+    {
+      "dataset": "круг",
+      "model": "4+4 нейрона, tanh",
+      "accuracy": 0.967
+    },
+    {
+      "dataset": "круг",
+      "model": "4+4 нейрона, ReLU",
+      "accuracy": 0.958
+    },
+    {
+      "dataset": "XOR",
+      "model": "без скрытых слоёв (лог. регрессия)",
+      "accuracy": 0.842
+    },
+    {
+      "dataset": "XOR",
+      "model": "2 нейрона, tanh",
+      "accuracy": 0.85
+    },
+    {
+      "dataset": "XOR",
+      "model": "4+4 нейрона, tanh",
+      "accuracy": 0.883
+    },
+    {
+      "dataset": "XOR",
+      "model": "4+4 нейрона, ReLU",
+      "accuracy": 0.858
+    },
+    {
+      "dataset": "два гаусса",
+      "model": "без скрытых слоёв (лог. регрессия)",
+      "accuracy": 0.917
+    },
+    {
+      "dataset": "два гаусса",
+      "model": "2 нейрона, tanh",
+      "accuracy": 0.925
+    },
+    {
+      "dataset": "два гаусса",
+      "model": "4+4 нейрона, tanh",
+      "accuracy": 0.925
+    },
+    {
+      "dataset": "два гаусса",
+      "model": "4+4 нейрона, ReLU",
+      "accuracy": 0.917
+    },
+    {
+      "dataset": "спираль",
+      "model": "без скрытых слоёв (лог. регрессия)",
+      "accuracy": 0.633
+    },
+    {
+      "dataset": "спираль",
+      "model": "2 нейрона, tanh",
+      "accuracy": 0.808
+    },
+    {
+      "dataset": "спираль",
+      "model": "4+4 нейрона, tanh",
+      "accuracy": 0.917
+    },
+    {
+      "dataset": "спираль",
+      "model": "4+4 нейрона, ReLU",
+      "accuracy": 0.908
+    }
+  ],
+  "noise": [
+    {
+      "noise": 0.0,
+      "accuracy": 0.993
+    },
+    {
+      "noise": 0.05,
+      "accuracy": 0.947
+    },
+    {
+      "noise": 0.1,
+      "accuracy": 0.887
+    },
+    {
+      "noise": 0.2,
+      "accuracy": 0.747
+    },
+    {
+      "noise": 0.3,
+      "accuracy": 0.62
+    }
+  ],
+  "gradient_check": 4.3784853520634215e-09,
+  "xor": {
+    "final_loss": 0.00079,
+    "predictions": [
+      0.0001,
+      0.9991,
+      0.9991,
+      0.0013
+    ]
+  }
+}
